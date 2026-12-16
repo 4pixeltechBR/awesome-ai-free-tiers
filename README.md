@@ -106,7 +106,9 @@ Are you an inference provider offering a permanent free tier or micro-budget pla
 
 ---
 
-## 📊 Master Comparison Table (Audited Live)
+## 📊 Master Comparison Table
+  * [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint. Free unlimited tier with 21 keyless free models, no API key required, no credit card. [#opensource](https://github.com/grexlabs/Grexlabs)
+ (Audited Live)
 
 
 ### 🏛️ The 4 Strategic Pillars: Audited Inference Platforms (v17 Update) 🆕
