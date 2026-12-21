@@ -249,6 +249,7 @@ The v17 audit recalibrates 64 documented providers against upstream official lim
 | **`sabia-4`** | Sabiá-4 Frontier | **60** | **128,000 / 10,000** | `https://chat.maritaca.ai/api` | #1 LLM for Portuguese, Brazilian legal & cultural context |
 | **`sabia-4-thinking`** | Sabiá-4 Reasoning | **60** | **128,000 / 10,000** | `https://chat.maritaca.ai/api` | Extended Chain-of-Thought & tool calling |
 | **`sabiazinho-4`** | Sabiazinho-4 Fast | **60** | **128,000 / 10,000** | `https://chat.maritaca.ai/api` | Ultra-low latency, optimized for lightweight tasks |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints. | - | - | - | - |
 
 *Note: Free Tier 0 includes 4,000,000 characters/day (~1M tokens/day) on the Batch API. Pay-as-you-go rates in BRL: Sabiá-4 (R$ 5 in / R$ 20 out per 1M tokens), Sabiazinho-4 (R$ 1 in / R$ 4 out), with 50% discount during off-peak hours (22h–06h BRT) and Batch.*
 
